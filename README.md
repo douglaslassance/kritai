@@ -47,7 +47,7 @@ The Generate, Edit and Frame tabs can run on fal.ai instead of your Mac. Open th
 
 ## Development
 
-Linting and formatting run through [ruff](https://docs.astral.sh/ruff/) via `uv`, and CI checks both on every pull request.
+Linting and formatting run through [ruff](https://docs.astral.sh/ruff/) via `uv`.
 
 ```bash
 uv sync
