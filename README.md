@@ -21,7 +21,7 @@ The `mflux` install is optional up front: the first time you run a local action 
 > [!tip]
 > Some HuggingFace models are gated and require logging in with an access token. Run `hf auth login` before downloading them.
 
-## Installation
+## Install
 
 ```bash
 git clone https://github.com/yourname/kritai.git
